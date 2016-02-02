@@ -2,12 +2,11 @@ Welcome to the index.html wiki!
 <!DOCTYPE html>
 <html>
 <head>
-<title>Page Title</title>
-</head>
+<title>Who to design a website</title>
 <body>
 
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
+<h1>First Step to create a web page </h1>
+<p>Create a notepad account .</p>
 
 </body>
 </html>
